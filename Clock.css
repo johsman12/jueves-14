@@ -1,0 +1,9 @@
+
+
+.Clock-container{
+    padding: 2rem 4 rem;
+    background-color: whitesmoke;
+    border-radius: 12px;
+    font-family: monospace;
+    font-size: 2rem;
+}
